@@ -87,8 +87,8 @@ export function localDemoReply(
     }
 
     return isArabic
-      ? "مش بيرد ولا بينشر على إنستجرام، والنشر على فيسبوك بس. مش مربوط بأي CRM جاهز، ومفيش ربط جاهز مع متاجر غير EasyOrders. تأكيد الأوردرات شغال على الأوردرات اللي بتيجي من متجر مربوط. ومش بيفهم الفويس والصور في الكومنتات وشات الموقع."
-      : "It doesn't reply or publish on Instagram, and publishing is Facebook only. It has no ready-made CRM integration, and no ready-made store connections other than EasyOrders. Order confirmation works on orders from a connected store. It doesn't understand voice notes and images in comments or the site chat.";
+      ? "مش بيرد ولا بينشر على إنستجرام، والنشر على فيسبوك بس. مش مربوط بأي CRM جاهز، ومفيش ربط جاهز مع متاجر غير wkil.store أو ويب هوك. تأكيد الأوردرات شغال على الأوردرات اللي بتيجي من متجر مربوط. ومش بيفهم الفويس والصور في الكومنتات وشات الموقع."
+      : "It doesn't reply or publish on Instagram, and publishing is Facebook only. It has no ready-made CRM integration, and no ready-made store connections other than wkil.store or a webhook. Order confirmation works on orders from a connected store. It doesn't understand voice notes and images in comments or the site chat.";
   }
 
   if (hasAny(["مش عارف", "ميعرفش", "doesn’t know", "don't know", "unknown"])) {
@@ -105,10 +105,10 @@ export function localDemoReply(
     return pricingReply;
   }
 
-  if (hasAny(["order", "confirm", "cancel", "طلب", "أوردر", "اوردر", "تأكيد", "أكد", "إلغاء", "شحن", "easyorders", "store", "shop", "webhook", "متجر", "ويب هوك"])) {
+  if (hasAny(["order", "confirm", "cancel", "طلب", "أوردر", "اوردر", "تأكيد", "أكد", "إلغاء", "شحن", "wkil.store", "store", "shop", "webhook", "متجر", "ويب هوك"])) {
     return isArabic
-      ? "هتحتاج خطة مدفوعة، ومتجر على EasyOrders أو بيبعت لويب هوك، ورقم واتساب متصل، وقالب معتمد من ميتا من النوع الخدمي، مش إعلان. وبعدها كل أوردر جديد بتروح عليه رسالة للعميل فيها زرار تأكيد وزرار إلغاء."
-      : "You'll need a paid plan, a store on EasyOrders or one that sends to a webhook, a connected WhatsApp number, and a Meta-approved template of the service type, not an ad. Then each new order triggers a message to the customer with confirm and cancel buttons.";
+      ? "هتحتاج خطة مدفوعة، ومتجر على wkil.store أو بيبعت لويب هوك، ورقم واتساب متصل، وقالب معتمد من ميتا من النوع الخدمي، مش إعلان. وبعدها كل أوردر جديد بتروح عليه رسالة للعميل فيها زرار تأكيد وزرار إلغاء."
+      : "You'll need a paid plan, a store on wkil.store or one that sends to a webhook, a connected WhatsApp number, and a Meta-approved template of the service type, not an ad. Then each new order triggers a message to the customer with confirm and cancel buttons.";
   }
 
   if (hasAny(["whatsapp", "messenger", "facebook", "channel", "reply", "replies", "واتساب", "ماسنجر", "فيسبوك", "قنوات", "قناة", "بيرد", "يرد", "كومنت"])) {

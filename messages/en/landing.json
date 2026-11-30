@@ -238,7 +238,7 @@
       "items": [
         "AI replies to your customers on WhatsApp, Messenger, Facebook comments and your site chat",
         "WhatsApp order confirmations with Confirm / Cancel buttons",
-        "Store connection: wkil.store, EasyOrders or webhook",
+        "Store connection: wkil.store or webhook",
         "A shared inbox: anything the team can't answer comes to you",
         "Memory for each customer, and a knowledge base for your business",
         "Wkil prepares your Facebook posts and schedules them",
@@ -326,8 +326,8 @@
         "answer": "Yes, if you like. The number stays on the app and the team replies alongside you, or you can use a dedicated number."
       },
       {
-        "question": "My store isn't on EasyOrders?",
-        "answer": "If your store can send orders to a webhook, you can connect it. If your system has an API, the team can look up a price or an order status from it on the Growth plan. Both need a technical person."
+        "question": "My store isn't on wkil.store?",
+        "answer": "If your store is on wkil.store, you connect it to Wkil Team. If it is on another platform that can send orders to a webhook, you connect that. If your system has an API, the team can look up a price or an order status from it on the Growth plan. The webhook and the API both need a technical person."
       }
     ]
   },
