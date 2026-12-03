@@ -85,7 +85,7 @@ test("every pricing placeholder is one the composer fills", () => {
   const known = new Set([
     "freeReplies", "maxBusinesses", "replyCredits", "confirmationCredits",
     "confirmationCreditsText", "trialDays", "trialCredits", "packCredits", "packPriceEgp",
-    "packReplies", "packConfirmations", "packValidDays", "scaleCredits", "customFromEgp",
+    "packReplies", "packValidDays", "scaleCredits", "customFromEgp",
     "credits", "replies", "confirmations", "tasksPerWeek", "starterPrice", "growthPrice",
     "scalePrice",
   ]);

@@ -192,6 +192,7 @@ export interface LandingMessages extends Omit<LandingCopy, "audience" | "pricing
     "notes" | "plans" | "accordions" | "trial"
   > & {
     poweredByBadge: string;
+    unlimitedConfirmations: string;
     notes: Record<"credits" | "renewal" | "assistant" | "protection", string>;
     plans: Record<"free" | "starter" | "growth" | "scale", LandingPlanMessages>;
     trial: LandingLabelledText;

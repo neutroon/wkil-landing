@@ -12,6 +12,26 @@ test("the committed snapshot passes the type guard", () => {
   assert.equal(isPublicPlans(snapshot), true);
 });
 
+test("the snapshot carries the 3 Dec catalog: unlimited confirmations on paid plans only", () => {
+  assert.equal(snapshot.catalogVersion, "2026-12-03");
+  assert.deepEqual(
+    snapshot.plans.map((plan) => plan.confirmationsUnlimited),
+    [false, true, true, true],
+  );
+  assert.equal(snapshot.trial.confirmationsUnlimited, true);
+  assert.deepEqual(snapshot.pack, {
+    credits: 1000,
+    priceEgp: 249,
+    validDays: 90,
+    aiReplies: 250,
+    confirmations: 1000,
+  });
+  assert.deepEqual(
+    snapshot.plans.map((plan) => plan.packs.maxPerPeriod),
+    [0, 10, 10, 10],
+  );
+});
+
 test("the type guard rejects bodies the page cannot render", () => {
   const broken = (change) => {
     const copy = structuredClone(snapshot);
@@ -29,6 +49,11 @@ test("the type guard rejects bodies the page cannot render", () => {
   assert.equal(isPublicPlans(broken((c) => delete c.pack)), false);
   assert.equal(isPublicPlans(broken((c) => (c.currency = "USD"))), false);
   assert.equal(isPublicPlans(broken((c) => (c.weights.aiReply = 0))), false);
+  // Since 3 Dec the unlimited flag is required, on every plan and on the trial.
+  assert.equal(isPublicPlans(broken((c) => delete c.plans[1].confirmationsUnlimited)), false);
+  assert.equal(isPublicPlans(broken((c) => delete c.plans[0].confirmationsUnlimited)), false);
+  assert.equal(isPublicPlans(broken((c) => (c.plans[2].confirmationsUnlimited = "true"))), false);
+  assert.equal(isPublicPlans(broken((c) => delete c.trial.confirmationsUnlimited)), false);
   // Fields may be added within v1.
   assert.equal(isPublicPlans(broken((c) => (c.pricesIncludeVat = false))), true);
 });

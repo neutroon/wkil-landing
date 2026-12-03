@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-11-28",
+  "catalogVersion": "2026-12-03",
   "currency": "EGP",
   "weights": {
     "aiReply": 4,
@@ -17,6 +17,7 @@
       "monthlyCredits": 200,
       "aiReplies": 50,
       "confirmations": 200,
+      "confirmationsUnlimited": false,
       "assistantTasksPerWeek": 5,
       "maxBusinesses": 1,
       "poweredByBadge": true,
@@ -33,12 +34,13 @@
       "monthlyCredits": 1500,
       "aiReplies": 375,
       "confirmations": 1500,
+      "confirmationsUnlimited": true,
       "assistantTasksPerWeek": 11,
       "maxBusinesses": 1,
       "poweredByBadge": false,
       "packs": {
         "eligible": true,
-        "maxPerPeriod": 2
+        "maxPerPeriod": 10
       },
       "recommended": false
     },
@@ -49,12 +51,13 @@
       "monthlyCredits": 9000,
       "aiReplies": 2250,
       "confirmations": 9000,
+      "confirmationsUnlimited": true,
       "assistantTasksPerWeek": 55,
       "maxBusinesses": 1,
       "poweredByBadge": false,
       "packs": {
         "eligible": true,
-        "maxPerPeriod": 3
+        "maxPerPeriod": 10
       },
       "recommended": true
     },
@@ -65,12 +68,13 @@
       "monthlyCredits": 20000,
       "aiReplies": 5000,
       "confirmations": 20000,
+      "confirmationsUnlimited": true,
       "assistantTasksPerWeek": 110,
       "maxBusinesses": 3,
       "poweredByBadge": false,
       "packs": {
         "eligible": true,
-        "maxPerPeriod": 7
+        "maxPerPeriod": 10
       },
       "recommended": false
     }
@@ -79,14 +83,15 @@
     "planId": "growth",
     "days": 14,
     "credits": 1500,
-    "aiReplies": 375
+    "aiReplies": 375,
+    "confirmationsUnlimited": true
   },
   "pack": {
-    "credits": 4000,
-    "priceEgp": 499,
+    "credits": 1000,
+    "priceEgp": 249,
     "validDays": 90,
-    "aiReplies": 1000,
-    "confirmations": 4000
+    "aiReplies": 250,
+    "confirmations": 1000
   },
   "custom": {
     "fromPriceEgp": 7999
