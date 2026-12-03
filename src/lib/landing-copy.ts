@@ -41,7 +41,6 @@ function catalogValues(plans: PublicPlans) {
     packCredits: formatNumber(pack.credits),
     packPriceEgp: formatNumber(pack.priceEgp),
     packReplies: formatNumber(pack.aiReplies),
-    packConfirmations: formatNumber(pack.confirmations),
     packValidDays: formatNumber(pack.validDays),
     scaleCredits: formatNumber(scale.monthlyCredits),
     customFromEgp: formatNumber(custom.fromPriceEgp),
@@ -90,6 +89,10 @@ export function composeLandingCopy(
         tasksPerWeek: formatNumber(plan.assistantTasksPerWeek),
       }),
     ];
+
+    if (plan.confirmationsUnlimited) {
+      features.splice(1, 0, pricing.unlimitedConfirmations);
+    }
 
     if (plan.poweredByBadge) {
       features.push(pricing.poweredByBadge);

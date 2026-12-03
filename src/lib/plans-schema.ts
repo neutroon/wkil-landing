@@ -12,6 +12,8 @@ export interface PublicPlan {
   monthlyCredits: number;
   aiReplies: number;
   confirmations: number;
+  /** True on paid plans: order confirmations spend no credits. `confirmations` is for Free only. */
+  confirmationsUnlimited: boolean;
   assistantTasksPerWeek: number;
   maxBusinesses: number;
   poweredByBadge: boolean;
@@ -31,7 +33,13 @@ export interface PublicPlans {
     staffMessage: number;
   };
   plans: PublicPlan[];
-  trial: { planId: PlanId; days: number; credits: number; aiReplies: number };
+  trial: {
+    planId: PlanId;
+    days: number;
+    credits: number;
+    aiReplies: number;
+    confirmationsUnlimited: boolean;
+  };
   pack: {
     credits: number;
     priceEgp: number;
@@ -65,6 +73,7 @@ function isPublicPlan(value: unknown): value is PublicPlan {
     isCount(value.monthlyCredits) &&
     isCount(value.aiReplies) &&
     isCount(value.confirmations) &&
+    typeof value.confirmationsUnlimited === "boolean" &&
     isCount(value.assistantTasksPerWeek) &&
     isCount(value.maxBusinesses) &&
     typeof value.poweredByBadge === "boolean" &&
@@ -111,6 +120,7 @@ export function isPublicPlans(value: unknown): value is PublicPlans {
     isCount(trial.days) &&
     isCount(trial.credits) &&
     isCount(trial.aiReplies) &&
+    typeof trial.confirmationsUnlimited === "boolean" &&
     isRecord(pack) &&
     isCount(pack.credits) &&
     isCount(pack.priceEgp) &&
