@@ -171,8 +171,8 @@ export interface LandingPlanMessages {
   tagline: string;
   cta: string;
   features: {
-    credits: string;
     assistant: string;
+    replies: string;
     support?: string;
   };
 }

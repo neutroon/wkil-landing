@@ -37,12 +37,11 @@ function catalogValues(plans: PublicPlans) {
     confirmationCredits: weights.orderConfirmation,
     confirmationCreditsText: formatNumber(weights.orderConfirmation),
     trialDays: formatNumber(trial.days),
-    trialCredits: formatNumber(trial.credits),
-    packCredits: formatNumber(pack.credits),
+    trialReplies: formatNumber(trial.aiReplies),
     packPriceEgp: formatNumber(pack.priceEgp),
     packReplies: formatNumber(pack.aiReplies),
     packValidDays: formatNumber(pack.validDays),
-    scaleCredits: formatNumber(scale.monthlyCredits),
+    scaleReplies: formatNumber(scale.aiReplies),
     customFromEgp: formatNumber(custom.fromPriceEgp),
   };
 }
@@ -78,20 +77,21 @@ export function composeLandingCopy(
       throw new Error(`Landing copy has no "${plan.id}" plan`);
     }
 
+    // In this order: the team, replies to customers, then order confirmations.
     const base = `pricing.plans.${plan.id}.features`;
     const features = [
-      t(`${base}.credits`, {
-        credits: formatNumber(plan.monthlyCredits),
+      t(`${base}.assistant`, {
+        tasks: plan.assistantTasksPerWeek,
+        tasksPerWeek: formatNumber(plan.assistantTasksPerWeek),
+      }),
+      t(`${base}.replies`, {
         replies: formatNumber(plan.aiReplies),
         confirmations: formatNumber(plan.confirmations),
-      }),
-      t(`${base}.assistant`, {
-        tasksPerWeek: formatNumber(plan.assistantTasksPerWeek),
       }),
     ];
 
     if (plan.confirmationsUnlimited) {
-      features.splice(1, 0, pricing.unlimitedConfirmations);
+      features.push(pricing.unlimitedConfirmations);
     }
 
     if (plan.poweredByBadge) {
