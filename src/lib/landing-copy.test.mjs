@@ -84,9 +84,9 @@ test("no pricing string holds a literal catalog number", () => {
 test("every pricing placeholder is one the composer fills", () => {
   const known = new Set([
     "freeReplies", "maxBusinesses", "replyCredits", "confirmationCredits",
-    "confirmationCreditsText", "trialDays", "trialCredits", "packCredits", "packPriceEgp",
-    "packReplies", "packValidDays", "scaleCredits", "customFromEgp",
-    "credits", "replies", "confirmations", "tasksPerWeek", "starterPrice", "growthPrice",
+    "confirmationCreditsText", "trialDays", "trialReplies", "packPriceEgp",
+    "packReplies", "packValidDays", "scaleReplies", "customFromEgp",
+    "replies", "confirmations", "tasks", "tasksPerWeek", "starterPrice", "growthPrice",
     "scalePrice",
   ]);
 

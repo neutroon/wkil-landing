@@ -221,12 +221,12 @@
   },
   "pricing": {
     "title": "Pricing",
-    "intro": "All plans are in Egyptian pounds. Every plan has two allowances: message credits for what the team sends your customers, and time with Wkil for your own tasks.",
+    "intro": "All plans are in Egyptian pounds. Every plan has two allowances: a full team for your own work, and Wkil's replies to your customers' messages.",
     "metaFees": "WhatsApp fees aren't part of the plan price. You pay them to Meta directly, with no markup from Wkil: on order confirmation messages, and on WhatsApp replies after the first 1,000 messages a month per number. The thank-you message after a customer taps Confirm or Cancel counts as a reply. Messenger and site chat carry no Meta fees.",
     "metaLink": "See Meta's current prices",
     "notes": {
-      "credits": "Message credits pay for what the team sends your customers: an AI reply to a customer uses {replyCredits} credits. Order confirmations are unlimited on paid plans, and on Free each one uses {confirmationCredits, plural, one {# credit} other {# credits}}. Thank-you messages after a button tap, handover notices and anything your staff send don't use credits.",
-      "renewal": "Credits renew every month and don't carry over.",
+      "credits": "On paid plans, the replies in your plan are for your customers' messages only, and order confirmations are unlimited. On Free, replies and confirmations share one balance: a reply uses {replyCredits} credits and each confirmation {confirmationCredits, plural, one {# credit} other {# credits}}. Thank-you messages after a button tap, handover notices and anything your staff send don't count.",
+      "renewal": "Replies renew every month and don't carry over.",
       "assistant": "Wkil has a limit every 5 hours and a weekly limit, shared by everyone on your account. You always see how much is left and when it renews. Task numbers are approximate: a quick question uses less than a full content plan.",
       "protection": "To protect your number from WhatsApp restrictions, confirmations go to a limited number of new customers each day. The rest wait and go out as soon as the limit allows."
     },
@@ -251,8 +251,8 @@
         "tagline": "Try the whole team for free.",
         "cta": "Start free",
         "features": {
-          "credits": "{credits} credits a month: {replies} AI replies to your customers, or {confirmations} order confirmations",
-          "assistant": "Wkil for your tasks: about {tasksPerWeek} a week"
+          "assistant": "A full team for your work: about {tasks, plural, one {# task} other {{tasksPerWeek} tasks}} a week",
+          "replies": "Wkil answers {replies} messages from your customers, or confirms {confirmations} orders"
         }
       },
       "starter": {
@@ -260,8 +260,8 @@
         "tagline": "For owners still answering customers themselves.",
         "cta": "Subscribe to Starter",
         "features": {
-          "credits": "{credits} message credits = about {replies} AI replies to your customers",
-          "assistant": "Wkil for your tasks: about {tasksPerWeek} a week",
+          "assistant": "A full team for your work: about {tasks, plural, one {# task} other {{tasksPerWeek} tasks}} a week",
+          "replies": "Wkil answers {replies} messages from your customers",
           "support": "Support by email"
         }
       },
@@ -270,8 +270,8 @@
         "tagline": "For businesses busy every day.",
         "cta": "Subscribe to Growth",
         "features": {
-          "credits": "{credits} message credits = about {replies} AI replies to your customers",
-          "assistant": "Wkil for your tasks: about {tasksPerWeek} a week",
+          "assistant": "A full team for your work: about {tasks, plural, one {# task} other {{tasksPerWeek} tasks}} a week",
+          "replies": "Wkil answers {replies} messages from your customers",
           "support": "Priority support on WhatsApp"
         }
       },
@@ -280,27 +280,27 @@
         "tagline": "For more than one business, or a full team.",
         "cta": "Subscribe to Scale",
         "features": {
-          "credits": "{credits} message credits = about {replies} AI replies to your customers",
-          "assistant": "Wkil for your tasks: about {tasksPerWeek} a week",
+          "assistant": "A full team for your work: about {tasks, plural, one {# task} other {{tasksPerWeek} tasks}} a week",
+          "replies": "Wkil answers {replies} messages from your customers",
           "support": "Priority support, and setup with us"
         }
       }
     },
     "trial": {
       "label": "Try first",
-      "text": "Growth free for {trialDays} days, with {trialCredits} message credits and unlimited order confirmations. Meta's message fees are yours, and afterwards you pick your plan or stay on Free."
+      "text": "Growth free for {trialDays} days: a full team for your work, Wkil answering {trialReplies} messages from your customers, and unlimited order confirmations. Meta's message fees are yours, and afterwards you pick your plan or stay on Free."
     },
     "accordions": {
       "pack": {
-        "question": "Ran out of message credits?",
-        "answer": "Add {packCredits} credits ({packReplies} AI replies) for EGP {packPriceEgp}, valid for {packValidDays} days, or move up a plan. Until then, new conversations go to your inbox with a short note to the customer, and order confirmations keep going out."
+        "question": "Out of replies?",
+        "answer": "Add {packReplies} replies to your customers' messages for EGP {packPriceEgp}, valid for {packValidDays} days, or move up a plan. Until then, new conversations go to your inbox with a short note to the customer, and order confirmations keep going out."
       },
       "limit": {
         "question": "Reached Wkil's limit?",
         "answer": "Wait until the time shown, or move up a plan. AI replies to your customers and order confirmations are never affected."
       },
       "custom": {
-        "question": "An agency, or more than {scaleCredits} credits a month?",
+        "question": "An agency, or more than {scaleReplies} customer messages a month?",
         "answer": "A custom plan starts at EGP {customFromEgp} a month, invoiced by bank transfer.",
         "button": "Contact us"
       }
