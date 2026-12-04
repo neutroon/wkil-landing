@@ -33,7 +33,7 @@
     "subtitle": "One answers your customers, one confirms orders, one prepares your posts. You talk to Wkil, which runs the team and comes back with the result.",
     "primaryCta": "Start free",
     "secondaryCta": "Meet the team",
-    "note": "The free plan includes {freeReplies} AI replies to your customers a month, with nothing to pay."
+    "note": "On the free plan, Wkil answers {freeReplies} messages from your customers every month, with nothing to pay."
   },
   "diagram": {
     "ariaLabel": "You talk to Wkil, Wkil runs the team, and the team serves your customers on WhatsApp, Messenger, site chat and Facebook.",
@@ -227,7 +227,7 @@
     "notes": {
       "credits": "On paid plans, the replies in your plan are for your customers' messages only, and order confirmations are unlimited. On Free, replies and confirmations share one balance: a reply uses {replyCredits} credits and each confirmation {confirmationCredits, plural, one {# credit} other {# credits}}. Thank-you messages after a button tap, handover notices and anything your staff send don't count.",
       "renewal": "Replies renew every month and don't carry over.",
-      "assistant": "Wkil has a limit every 5 hours and a weekly limit, shared by everyone on your account. You always see how much is left and when it renews. Task numbers are approximate: a quick question uses less than a full content plan.",
+      "assistant": "Your team has a limit every 5 hours and a weekly limit, shared by everyone on your account. You always see how much is left and when it renews. Task numbers are approximate: a quick question uses less than a full content plan.",
       "protection": "To protect your number from WhatsApp restrictions, confirmations go to a limited number of new customers each day. The rest wait and go out as soon as the limit allows."
     },
     "unit": "EGP / month",
@@ -296,7 +296,7 @@
         "answer": "Add {packReplies} replies to your customers' messages for EGP {packPriceEgp}, valid for {packValidDays} days, or move up a plan. Until then, new conversations go to your inbox with a short note to the customer, and order confirmations keep going out."
       },
       "limit": {
-        "question": "Reached Wkil's limit?",
+        "question": "Reached your team's limit?",
         "answer": "Wait until the time shown, or move up a plan. AI replies to your customers and order confirmations are never affected."
       },
       "custom": {
@@ -333,7 +333,7 @@
     ]
   },
   "signup": {
-    "title": "Hire your team today. The first {freeReplies} AI replies to your customers each month are free.",
+    "title": "Hire your team today. Wkil answers the first {freeReplies} messages from your customers each month for free.",
     "primary": "Start free",
     "secondary": "See pricing"
   },
