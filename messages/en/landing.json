@@ -252,7 +252,7 @@
         "cta": "Start free",
         "features": {
           "assistant": "A full team for your work: about {tasks, plural, one {# task} other {{tasksPerWeek} tasks}} a week",
-          "replies": "Wkil answers {replies} messages from your customers, or confirms {confirmations} orders"
+          "replies": "Wkil answers {replies} messages from your customers, or confirms up to {confirmations} orders a month"
         }
       },
       "starter": {

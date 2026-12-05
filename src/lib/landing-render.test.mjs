@@ -73,7 +73,7 @@ for (const locale of ["ar", "en"]) {
     const { pricing } = compose(locale);
     const unlimited = messages[locale].pricing.unlimitedConfirmations;
     const orConfirmations =
-      locale === "en" ? /\bor confirms [\d,]+ orders/ : /أو يأكد [\d,]+ طلب/;
+      locale === "en" ? /\bor confirms (up to )?[\d,]+ orders/ : /أو يأكد (لحد )?[\d,]+ طلب/;
     const [free, ...paid] = pricing.plans;
 
     assert.equal(paid.length, 3);
@@ -88,6 +88,11 @@ for (const locale of ["ar", "en"]) {
     assert.ok(!free.features.includes(unlimited));
     assert.match(free.features[1], orConfirmations);
     assert.ok(free.features[1].includes(format.format(plans.plans[0].confirmations)));
+    // Free's confirmations are a monthly cap, not a promise of that many.
+    assert.match(
+      free.features[1],
+      locale === "en" ? /confirms up to [\d,]+ orders a month$/ : /يأكد لحد [\d,]+ طلب في الشهر$/,
+    );
   });
 
   test(`${locale}: a plan without the unlimited flag gets no unlimited line`, () => {
