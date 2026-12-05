@@ -147,6 +147,12 @@ for (const locale of ["ar", "en"]) {
     assert.ok(custom.answer.includes("7,999"));
   });
 
+  test(`${locale}: pricing never says replies on their own, only customer messages`, () => {
+    const { plans, trial, notes, accordions } = compose(locale).pricing;
+    const text = JSON.stringify({ plans, trial, notes, accordions });
+    assert.doesNotMatch(text, locale === "en" ? /\b[Rr]eplies\b/ : /الردود|(^|[\s"(])رد([\s،.]|$)/);
+  });
+
   test(`${locale}: no placeholder or ICU syntax is left in the composed copy`, () => {
     for (const text of allStrings(compose(locale))) {
       assert.doesNotMatch(text, /[{}]/, text);
@@ -184,8 +190,8 @@ for (const locale of ["ar", "en"]) {
 
 test("ar: the order confirmation credit keeps its singular form and takes a plural otherwise", () => {
   const one = compose("ar").pricing.notes[0];
-  assert.match(one, /الرد الواحد بـ 4 نقط، وكل تأكيد بنقطة\./);
-  assert.match(compose("en").pricing.notes[0], /a reply uses 4 credits and each confirmation 1 credit\./);
+  assert.match(one, /كل رسالة من عملائك بـ 4 نقط، وكل تأكيد بنقطة\./);
+  assert.match(compose("en").pricing.notes[0], /each customer message uses 4 credits and each confirmation 1 credit\./);
 
   const two = structuredClone(plans);
   two.weights.orderConfirmation = 2;
