@@ -252,7 +252,7 @@
         "cta": "ابدأ ببلاش",
         "features": {
           "assistant": "فريق كامل لشغلك هيعملك حوالي {tasks, plural, one {مهمة واحدة} two {مهمتين} few {{tasksPerWeek} مهام} other {{tasksPerWeek} مهمة}} في الأسبوع",
-          "replies": "وكيل هيرد على {replies} رسالة من عملائك، أو يأكد {confirmations} طلب"
+          "replies": "وكيل هيرد على {replies} رسالة من عملائك، أو يأكد لحد {confirmations} طلب في الشهر"
         }
       },
       "starter": {
