@@ -11,7 +11,7 @@ interface PrivacyPageProps {
   params: Promise<{ locale: string }>;
 }
 
-const LAST_UPDATED = new Date(Date.UTC(2026, 10, 24));
+const LAST_UPDATED = new Date(Date.UTC(2026, 11, 9));
 const CONTACT_EMAIL = "support@wkil.app";
 
 function formatLastUpdated(locale: Locale) {
@@ -58,11 +58,14 @@ const privacyCopy = {
         title: "Team memory",
         body: [
           "The AI team in your team chat can remember short notes about you between conversations, such as your preferred language or dialect, how you like answers written, and what you take care of at the business, so you do not have to repeat them.",
-          "It is designed not to keep facts about the business itself, such as products, prices, or policies, information about your customers, or details about other people. Business information belongs in your knowledge base, where changes need an owner or admin approval.",
-          "Memories are personal to you within one business. Other members of the business, including its owner and admins, cannot see them, and memories are never used to answer your customers.",
-          "Memory is on when you start using the team chat, and the chat tells you so the first time. You can turn it off at any time, and you can view, edit, or delete your memories in Settings, Memory.",
+          "The team can also keep shared notes about the people and companies your business works with, such as customers, suppliers, and couriers, when someone in the team chat tells it something useful about them (for example, that a customer prefers evening delivery). Products, prices, and policies still belong in your knowledge base, where changes need an owner or admin approval.",
+          "Memories about you are personal to you within one business. Other members of the business, including its owner and admins, cannot see them. Notes about people and companies belong to the business: the team uses them for every member of that business, and any member can see them and delete one in Settings, Business notes, or ask the team what it knows about someone or to forget it.",
+          "Neither your memories nor the business's notes are ever shared with another business or used to answer your customers.",
+          "Memory is on when you start using the team chat, and the chat tells you so the first time. You can turn it off at any time; while it is off, the team neither uses nor keeps memories or business notes in your chats. You can view or delete your memories in Settings, Memory.",
           "Memories stay when you delete a conversation. They are deleted when you leave or are removed from the business, when the business or your account is deleted, or after 13 months without using the team chat in that business.",
-          "When the team uses or updates your memories, their text is sent with your message to the AI provider that runs the team (currently Anthropic, and Google where configured), under the same terms as the rest of the team chat. We do not sell memories or use them for advertising.",
+          "Notes about people and companies are deleted when the business is deleted, after 13 months without being updated, when a member deletes them in Settings, or within a day after a member asks the team to forget them. If one of your customers asks you to delete their information, delete their note or ask the team to forget them, or contact us.",
+          "Please do not share sensitive details such as ID numbers, card numbers, or health information in the team chat.",
+          "When the team uses or updates your memories or the business's notes, their text is sent with your message to the AI provider that runs the team (currently Anthropic, and Google where configured), under the same terms as the rest of the team chat. We do not sell memories or notes or use them for advertising.",
         ],
       },
       {
@@ -117,11 +120,14 @@ const privacyCopy = {
         title: "ذاكرة الفريق",
         body: [
           "يستطيع فريق الذكاء الاصطناعي في محادثة الفريق أن يتذكر ملاحظات قصيرة عنك بين المحادثات، مثل لغتك أو لهجتك المفضلة، وطريقة كتابة الإجابات التي تفضلها، والمهام التي تتولاها في النشاط التجاري، حتى لا تضطر إلى تكرارها.",
-          "وهو مصمَّم بحيث لا يحتفظ بمعلومات عن النشاط التجاري نفسه مثل المنتجات والأسعار والسياسات، ولا بمعلومات عن عملائك، ولا بتفاصيل عن أشخاص آخرين. فمكان معلومات النشاط التجاري هو قاعدة المعرفة، حيث يحتاج أي تغيير إلى موافقة المالك أو المسؤول.",
-          "الذكريات خاصة بك داخل نشاط تجاري واحد. ولا يستطيع الأعضاء الآخرون في النشاط التجاري، بمن فيهم المالك والمسؤولون، رؤيتها، ولا تُستخدم أبدًا في الرد على عملائك.",
-          "تكون الذاكرة مفعّلة عندما تبدأ استخدام محادثة الفريق، وتخبرك المحادثة بذلك في المرة الأولى. ويمكنك إيقافها في أي وقت، ورؤية ذكرياتك أو تعديلها أو حذفها من الإعدادات، ثم الذاكرة.",
+          "ويستطيع الفريق أيضًا الاحتفاظ بملاحظات مشتركة عن الأشخاص والشركات التي يتعامل معها نشاطك التجاري، مثل العملاء والموردين وشركات الشحن، عندما يخبره أحد في محادثة الفريق بمعلومة مفيدة عنهم (مثل أن عميلًا يفضّل التوصيل مساءً). أما المنتجات والأسعار والسياسات فمكانها قاعدة المعرفة، حيث يحتاج أي تغيير إلى موافقة المالك أو المسؤول.",
+          "ذكرياتك خاصة بك داخل نشاط تجاري واحد، ولا يستطيع الأعضاء الآخرون، بمن فيهم المالك والمسؤولون، رؤيتها. أما الملاحظات عن الأشخاص والشركات فهي ملك النشاط التجاري: يستخدمها الفريق مع كل أعضاء هذا النشاط، ويستطيع أي عضو رؤيتها وحذف أي منها من الإعدادات، ثم ملاحظات النشاط، أو أن يسأل الفريق عمّا يعرفه عن شخص ما أو يطلب منه نسيانه.",
+          "لا تُشارَك ذكرياتك ولا ملاحظات النشاط التجاري مع أي نشاط تجاري آخر، ولا تُستخدم أبدًا في الرد على عملائك.",
+          "تكون الذاكرة مفعّلة عندما تبدأ استخدام محادثة الفريق، وتخبرك المحادثة بذلك في المرة الأولى. ويمكنك إيقافها في أي وقت، وأثناء إيقافها لا يستخدم الفريق الذكريات ولا ملاحظات النشاط في محادثاتك ولا يحتفظ بها. ويمكنك رؤية ذكرياتك أو حذفها من الإعدادات، ثم الذاكرة.",
           "تبقى الذكريات عند حذف محادثة. وتُحذف عند مغادرتك النشاط التجاري أو إزالتك منه، أو عند حذف النشاط التجاري أو حسابك، أو بعد 13 شهرًا دون استخدام محادثة الفريق في ذلك النشاط التجاري.",
-          "عندما يستخدم الفريق ذكرياتك أو يحدّثها، يُرسَل نصها مع رسالتك إلى مزوّد الذكاء الاصطناعي الذي يشغّل الفريق (حاليًا Anthropic، وGoogle حيثما تم إعداده)، وفق الشروط نفسها التي تسري على باقي محادثة الفريق. ولا نبيع الذكريات ولا نستخدمها للإعلانات.",
+          "تُحذف الملاحظات عن الأشخاص والشركات عند حذف النشاط التجاري، أو بعد 13 شهرًا دون تحديثها، أو عندما يحذفها أحد الأعضاء من الإعدادات، أو خلال يوم من طلب أحد الأعضاء من الفريق نسيانها. وإذا طلب أحد عملائك حذف بياناته، فاحذف ملاحظته أو اطلب من الفريق نسيانه، أو تواصل معنا.",
+          "نرجو عدم مشاركة بيانات حساسة مثل أرقام الهوية أو البطاقات أو المعلومات الصحية في محادثة الفريق.",
+          "عندما يستخدم الفريق ذكرياتك أو ملاحظات النشاط التجاري أو يحدّثها، يُرسَل نصها مع رسالتك إلى مزوّد الذكاء الاصطناعي الذي يشغّل الفريق (حاليًا Anthropic، وGoogle حيثما تم إعداده)، وفق الشروط نفسها التي تسري على باقي محادثة الفريق. ولا نبيع الذكريات أو الملاحظات ولا نستخدمها للإعلانات.",
         ],
       },
       {
