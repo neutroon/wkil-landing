@@ -27,6 +27,14 @@ export function LandingPricing({
         <h2 className="section-title">{pricing.title}</h2>
         <p className="section-text">{pricing.intro}</p>
 
+        <div className="pricing-trial">
+          <div>
+            <span>{pricing.trial.label}</span>
+            <h3>{pricing.trial.title}</h3>
+          </div>
+          <p>{pricing.trial.text}</p>
+        </div>
+
         <div className="pricing-grid">
           {pricing.plans.map((plan) => (
             <article
@@ -109,17 +117,8 @@ export function LandingPricing({
           </ul>
         </div>
 
-        <p className="pricing-trial">
-          <strong>{pricing.trial.label}:</strong> {pricing.trial.text}
-        </p>
-
-        <ul className="pricing-notes">
-          {pricing.notes.map((note) => (
-            <li key={note}>{note}</li>
-          ))}
-        </ul>
-
         <div className="pricing-meta">
+          <h3>{pricing.metaTitle}</h3>
           <p>{pricing.metaFees}</p>
           <a
             className="text-link"
@@ -132,6 +131,14 @@ export function LandingPricing({
         </div>
 
         <div className="accordion-group">
+          <details className="accordion">
+            <summary>{pricing.notesTitle}</summary>
+            <div className="accordion-body">
+              {pricing.notes.map((note) => (
+                <p key={note}>{note}</p>
+              ))}
+            </div>
+          </details>
           {pricing.accordions.map((item) => (
             <details className="accordion" key={item.question}>
               <summary>{item.question}</summary>

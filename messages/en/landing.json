@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Wkil | A team of AI agents that works alongside you, run by Wkil",
-    "description": "Hire a team of AI agents: one answers your customers, one sends them WhatsApp messages, one prepares your Facebook posts. You talk to Wkil, and it runs them.",
+    "description": "Hire a team of AI agents: one answers your customers, one sends them WhatsApp messages, one prepares your Facebook and Instagram posts. You talk to Wkil, and it runs them.",
     "keywords": [
       "Wkil",
       "AI agents",
@@ -35,23 +35,25 @@
     "secondaryCta": "Meet the team",
     "note": "On the free plan, Wkil answers {freeReplies} messages from your customers every month, with nothing to pay."
   },
-  "diagram": {
-    "ariaLabel": "You talk to Wkil, Wkil runs the team, and the team serves your customers on WhatsApp, Messenger, site chat and Facebook.",
-    "you": "You",
-    "youHint": "Say what you need",
-    "managerHint": "Runs the whole team",
-    "teamLabel": "Your team",
-    "customers": "Your customers",
-    "customersHint": "Get a reply at any hour"
+  "heroChat": {
+    "ariaLabel": "Example: a customer asks for a price at 2 am, the team answers, and later the customer confirms the order with a button.",
+    "store": "Sara's Store",
+    "time": "2:14 am",
+    "question": "How much is the black jacket? Do you have it in L?",
+    "reply": "The black jacket is EGP 850, and L is in stock. Delivery to Cairo takes two days, and you pay on delivery.",
+    "order": "Order 1042: black jacket, size L, EGP 850. Shall we confirm it?",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "thanks": "Your order is confirmed. Thank you, Mona."
   },
   "channels": {
     "label": "The team works on",
     "items": [
       "WhatsApp",
       "Messenger",
-      "Site chat",
-      "Facebook comments",
-      "Facebook Pages"
+      "Instagram",
+      "Facebook",
+      "Site chat"
     ]
   },
   "teamDemo": {
@@ -147,7 +149,7 @@
       {
         "key": "support",
         "name": "Customer service agent",
-        "role": "Answers your customers on WhatsApp, Messenger, site chat and Facebook comments, from what it knows about your business. When it doesn't know, it passes the conversation to you.",
+        "role": "Answers your customers on WhatsApp, Messenger, Instagram, site chat and Facebook comments, from what it knows about your business. When it doesn't know, it passes the conversation to you.",
         "spares": "Answering \"how much?\" in the middle of the night."
       },
       {
@@ -159,7 +161,7 @@
       {
         "key": "content",
         "name": "Content agent",
-        "role": "Plans your posts, writes them, prepares their images, and publishes or schedules them on your Facebook Page.",
+        "role": "Plans your posts, writes them, prepares their images, and they go out on time on Facebook and Instagram once you approve.",
         "spares": "A quiet Page because there's no time to write."
       },
       {
@@ -180,7 +182,25 @@
         "role": "Have a job that isn't on the list? Hire an agent for it and tell it what to do, and Wkil adds it to your team.",
         "spares": "The recurring job nobody has time for."
       }
-    ]
+    ],
+    "samples": {
+      "ask": "How much?",
+      "answer": "EGP 850, and you pay on delivery.",
+      "order": "Order 1042 is ready. Confirm it?",
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "post": "Winter is here, with a discount on every jacket.",
+      "postTime": "Thursday 8:00 pm",
+      "sources": [
+        "Your website",
+        "Prices.pdf",
+        "Exchange policy"
+      ],
+      "total": "214",
+      "totalLabel": "conversations this week",
+      "answered": "189",
+      "answeredLabel": "answered by the team"
+    }
   },
   "audience": {
     "title": "This team is for you if you are",
@@ -207,7 +227,7 @@
     "items": [
       {
         "title": "Connect your channels",
-        "text": "WhatsApp, Messenger, your Facebook Page and your site chat."
+        "text": "WhatsApp, Messenger, Instagram, your Facebook Page and your site chat."
       },
       {
         "title": "Teach the team your business",
@@ -222,7 +242,7 @@
   "pricing": {
     "title": "Pricing",
     "intro": "All plans are in Egyptian pounds. Every plan has two allowances: a full team for your own work, and Wkil answering your customers' messages.",
-    "metaFees": "WhatsApp fees aren't part of the plan price. You pay them to Meta directly, with no markup from Wkil: on order confirmation messages, and on WhatsApp replies after the first 1,000 messages a month per number. The thank-you message after a customer taps Confirm or Cancel counts as a reply. Messenger and site chat carry no Meta fees.",
+    "metaFees": "WhatsApp fees aren't part of the plan price. You pay them to Meta directly, with no markup from Wkil: on order confirmation messages, and on WhatsApp replies after the first 1,000 messages a month per number. The thank-you message after a customer taps Confirm or Cancel counts as a reply. Messenger, Instagram and site chat carry no Meta fees.",
     "metaLink": "See Meta's current prices",
     "notes": {
       "credits": "On paid plans, the number in your plan is the customer messages Wkil answers, and order confirmations are unlimited. On Free, customer messages and confirmations share one balance: each customer message uses {replyCredits} credits and each confirmation {confirmationCredits, plural, one {# credit} other {# credits}}. Thank-you messages after a button tap, handover notices and anything your staff send don't count.",
@@ -236,12 +256,12 @@
     "included": {
       "title": "Every plan includes",
       "items": [
-        "AI replies to your customers on WhatsApp, Messenger, Facebook comments and your site chat",
+        "AI replies to your customers on WhatsApp, Messenger, Instagram, Facebook comments and your site chat",
         "WhatsApp order confirmations with Confirm / Cancel buttons",
         "Store connection: wkil.store or webhook",
         "A shared inbox: anything the team can't answer comes to you",
         "Memory for each customer, and a knowledge base for your business",
-        "Wkil prepares your Facebook posts and schedules them",
+        "Wkil prepares your Facebook and Instagram posts and schedules them",
         "Connect your own system through its API"
       ]
     },
@@ -288,7 +308,8 @@
     },
     "trial": {
       "label": "Try first",
-      "text": "Growth free for {trialDays} days: a full team for your work, Wkil answering {trialReplies} messages from your customers, and unlimited order confirmations. Meta's message fees are yours, and afterwards you pick your plan or stay on Free."
+      "title": "Growth free for {trialDays} days",
+      "text": "For {trialDays} days you get a full team for your work, Wkil answering {trialReplies} messages from your customers, and unlimited order confirmations. Meta's message fees are yours, and afterwards you pick your plan or stay on Free."
     },
     "accordions": {
       "pack": {
@@ -305,7 +326,9 @@
         "button": "Contact us"
       }
     },
-    "unlimitedConfirmations": "Unlimited order confirmations"
+    "unlimitedConfirmations": "Unlimited order confirmations",
+    "notesTitle": "How is my usage counted?",
+    "metaTitle": "Meta's WhatsApp fees"
   },
   "faq": {
     "title": "Common questions",
@@ -320,7 +343,7 @@
       },
       {
         "question": "Does the team work on Instagram?",
-        "answer": "No. The team works on WhatsApp, Messenger, site chat and Facebook comments, and publishes to Facebook Pages."
+        "answer": "Yes. The team answers Instagram messages and comments, and content plan posts with one image are published to your account once you approve. It needs to be an Instagram professional account."
       },
       {
         "question": "Can my number stay on the WhatsApp Business app?",
@@ -346,6 +369,6 @@
     "pricing": "Pricing",
     "team": "The team",
     "privacy": "Privacy",
-    "trademarks": "WhatsApp, Messenger, Facebook and Meta are trademarks of their owners. Wkil isn't affiliated with Meta."
+    "trademarks": "WhatsApp, Messenger, Instagram, Facebook and Meta are trademarks of their owners. Wkil isn't affiliated with Meta."
   }
 }

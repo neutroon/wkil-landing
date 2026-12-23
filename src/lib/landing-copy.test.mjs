@@ -137,18 +137,21 @@ test("copy avoids promises the product cannot back up", () => {
   }
 });
 
-// Instagram is not a channel. It may only appear in the one question that says so.
-test("Instagram appears only in the question that says it isn't supported", () => {
-  for (const [copy, pattern, no] of [
-    [ar, /إنستجرام|انستجرام/, /^لأ./],
-    [en, /instagram/i, /^No./],
+// Instagram covers messages, comments and content plan posts with one image. The FAQ says
+// exactly that, so the page doesn't promise reels, stories or carousels.
+test("Instagram is a channel, and its question says what it covers", () => {
+  for (const [copy, pattern, yes, oneImage] of [
+    [ar, /إنستجرام/, /^أيوه\./, /صورة واحدة/],
+    [en, /Instagram/, /^Yes\./, /one image/],
   ]) {
-    const { faq, ...rest } = copy;
-    const mentions = faq.items.filter((item) => pattern.test(JSON.stringify(item)));
+    const mentions = copy.faq.items.filter((item) => pattern.test(item.question));
+    const support = copy.team.members.find((member) => member.key === "support");
 
-    assert.doesNotMatch(JSON.stringify(rest), pattern);
+    assert.ok(copy.channels.items.some((item) => pattern.test(item)));
+    assert.match(support.role, pattern);
     assert.equal(mentions.length, 1);
-    assert.match(mentions[0].answer, no);
+    assert.match(mentions[0].answer, yes);
+    assert.match(mentions[0].answer, oneImage);
   }
 });
 
