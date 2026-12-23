@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, IBM_Plex_Sans_Arabic } from "next/font/google";
+import { Alexandria, Geist, IBM_Plex_Sans_Arabic } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { LookAround } from "@/components/LookAround";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { siteName } from "@/lib/seo";
 import { resolveWidgetEmbedConfig } from "@/lib/widget-embed";
@@ -11,6 +12,13 @@ const plexArabic = IBM_Plex_Sans_Arabic({
   variable: "--font-arabic",
   subsets: ["arabic", "latin"],
   weight: ["400", "500", "600"],
+  display: "swap",
+});
+
+/** Headlines only: a wide, heavy Arabic and Latin face named after the city. */
+const alexandria = Alexandria({
+  variable: "--font-display",
+  subsets: ["arabic", "latin"],
   display: "swap",
 });
 
@@ -58,11 +66,12 @@ export default async function LocaleLayout({
       lang={locale}
       dir={dir}
       data-wkil-theme="nile"
-      className={`${geistSans.variable} ${plexArabic.variable}`}
+      className={`${geistSans.variable} ${plexArabic.variable} ${alexandria.variable}`}
     >
       <body>
         <NextIntlClientProvider locale={locale} messages={{}}>
           {children}
+          <LookAround />
         </NextIntlClientProvider>
 
         {widgetEmbed ? (

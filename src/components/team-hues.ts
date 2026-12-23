@@ -1,4 +1,4 @@
-/** One hue per team member, so a member looks the same in the diagram, the cards and the chat. */
+/** One hue per team member, so a member looks the same in the hero, the tiles and the chat. */
 const hues: Record<string, number> = {
   manager: 210,
   support: 183,

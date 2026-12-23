@@ -1,13 +1,14 @@
-import type { CSSProperties } from "react";
 import { getAuthPath, supportEmail } from "@/lib/routes";
 import type { Locale } from "@/i18n/config";
 import type { LandingCopy } from "@/types/landing";
+import { ChannelStrip } from "./ChannelStrip";
 import { LandingBrand } from "./LandingBrand";
 import { LandingHeader } from "./LandingHeader";
+import { LandingHeroChat } from "./LandingHeroChat";
 import { LandingPricing } from "./LandingPricing";
+import { LandingTeam } from "./LandingTeam";
 import { LandingTeamDemo } from "./LandingTeamDemo";
-import { LandingTeamDiagram } from "./LandingTeamDiagram";
-import { memberHue } from "./team-hues";
+import { TeamCharacter } from "./TeamCharacter";
 
 interface LandingPageProps {
   copy: LandingCopy;
@@ -52,47 +53,19 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
               <p className="hero-note">{copy.hero.note}</p>
             </div>
 
-            <LandingTeamDiagram
-              channels={copy.channels.items}
-              diagram={copy.diagram}
+            <LandingHeroChat
+              chat={copy.heroChat}
+              exampleTag={copy.teamDemo.exampleTag}
               members={copy.team.members}
             />
           </div>
+          <ChannelStrip channels={copy.channels} />
         </section>
 
-        <section className="section section-surface" id="benefits">
+        <LandingTeam team={copy.team} />
+
+        <section className="section section-mint" id="chat">
           <div className="shell">
-            <h2 className="section-title">{copy.team.title}</h2>
-            <p className="section-text">{copy.team.intro}</p>
-
-            <ul className="team-grid">
-              {copy.team.members.map((member) => (
-                <li
-                  className={`team-card team-card-${member.key}`}
-                  key={member.key}
-                  style={{ "--member-hue": memberHue(member.key) } as CSSProperties}
-                >
-                  <h3>
-                    <span className="member-dot" aria-hidden="true" />
-                    {member.name}
-                  </h3>
-                  <p>{member.role}</p>
-                  <p className="team-spares">
-                    <span>{copy.team.sparesLabel}</span>
-                    {member.spares}
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        <section className="section" id="chat">
-          <div className="shell split">
-            <div className="split-head">
-              <h2 className="section-title">{copy.teamDemo.sectionTitle}</h2>
-              <p className="section-text">{copy.teamDemo.sectionIntro}</p>
-            </div>
             <LandingTeamDemo demo={copy.teamDemo} members={copy.team.members} />
           </div>
         </section>
@@ -101,9 +74,9 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
           <div className="shell">
             <h2 className="section-title">{copy.audience.title}</h2>
 
-            <ul className="audience-grid">
+            <ul className="audience-list">
               {copy.audience.items.map((item) => (
-                <li className="audience-card" key={item.name}>
+                <li key={item.name}>
                   <h3>{item.name}</h3>
                   <p className="audience-pain">{item.pain}</p>
                   <p>{item.gain}</p>
@@ -113,7 +86,7 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
           </div>
         </section>
 
-        <section className="section" id="steps">
+        <section className="section section-surface section-joined" id="steps">
           <div className="shell">
             <h2 className="section-title">{copy.steps.title}</h2>
 
@@ -137,8 +110,8 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
           signupPath={signupPath}
         />
 
-        <section className="section" id="faq">
-          <div className="shell">
+        <section className="section section-surface" id="faq">
+          <div className="shell faq-grid">
             <h2 className="section-title">{copy.faq.title}</h2>
 
             <div className="accordion-group">
@@ -154,7 +127,7 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
           </div>
         </section>
 
-        <section className="section section-surface" id="signup">
+        <section className="closing" id="signup">
           <div className="shell signup-grid">
             <h2 className="section-title">{copy.signup.title}</h2>
             <div className="signup-actions">
@@ -165,6 +138,11 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
                 {copy.signup.secondary}
               </a>
             </div>
+          </div>
+          <div aria-hidden="true" className="shell closing-team">
+            {copy.team.members.map((member) => (
+              <TeamCharacter key={member.key} member={member.key} />
+            ))}
           </div>
         </section>
       </main>
