@@ -75,7 +75,7 @@ export function LandingTeam({ team }: { team: LandingCopy["team"] }) {
         <h2 className="section-title">{team.title}</h2>
         <p className="section-text">{team.intro}</p>
 
-        <ul className="team-grid">
+        <ul aria-label={team.title} className="team-grid" tabIndex={0}>
           {team.members.map((member) => {
             const sample = sampleOf(member.key, team.samples);
 
