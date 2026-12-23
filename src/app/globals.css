@@ -285,6 +285,17 @@ button:disabled {
   background: var(--wk-bg-soft);
 }
 
+.button-whatsapp {
+  gap: 0.5rem;
+}
+
+.button-whatsapp svg {
+  fill: currentColor;
+  flex: none;
+  height: 1.25em;
+  width: 1.25em;
+}
+
 /* On the night green the main action is the lamp */
 .site-header .button,
 .hero .button-primary {
@@ -1658,6 +1669,16 @@ button:disabled {
   .pricing-tagline {
     min-height: 2lh;
   }
+}
+
+.pricing-help {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+  text-align: center;
 }
 
 /* ──────────────────────────────────────────────────────────────────────────

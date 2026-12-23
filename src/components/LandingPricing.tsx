@@ -5,6 +5,7 @@ import {
   supportEmail,
 } from "@/lib/routes";
 import type { LandingCopy } from "@/types/landing";
+import { WhatsAppButton } from "./WhatsAppButton";
 
 interface LandingPricingProps {
   locale: Locale;
@@ -92,6 +93,11 @@ export function LandingPricing({
               </ul>
             </article>
           ))}
+        </div>
+
+        <div className="pricing-help">
+          <p>{pricing.help.text}</p>
+          <WhatsAppButton label={pricing.help.cta} message={pricing.help.message} />
         </div>
 
         <div className="pricing-included">
