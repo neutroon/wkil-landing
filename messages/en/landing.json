@@ -327,6 +327,11 @@
       }
     },
     "unlimitedConfirmations": "Unlimited order confirmations",
+    "help": {
+      "text": "Not sure which plan fits? Message us and we'll help you choose.",
+      "cta": "Ask us on WhatsApp",
+      "message": "Hi, I'd like help choosing a Wkil plan for my business."
+    },
     "notesTitle": "How is my usage counted?",
     "metaTitle": "Meta's WhatsApp fees"
   },
@@ -358,7 +363,8 @@
   "signup": {
     "title": "Hire your team today. Wkil answers the first {freeReplies} messages from your customers each month for free.",
     "primary": "Start free",
-    "secondary": "See pricing"
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappMessage": "Hi, I'd like to know more about Wkil."
   },
   "demoChat": {
     "pricingReply": "There are 4 plans: Free, Starter at EGP {starterPrice} a month, Growth at EGP {growthPrice} and Scale at EGP {scalePrice}. Paid plans include unlimited order confirmations. Meta's WhatsApp fees are separate."
@@ -366,6 +372,7 @@
   "footer": {
     "tagline": "Wkil. A team of AI agents for businesses in Egypt.",
     "contactLabel": "Contact us",
+    "whatsappLabel": "WhatsApp",
     "pricing": "Pricing",
     "team": "The team",
     "privacy": "Privacy",

@@ -136,6 +136,7 @@ export function composeLandingCopy(
       metaFees: pricing.metaFees,
       metaLink: pricing.metaLink,
       notesTitle: pricing.notesTitle,
+      help: pricing.help,
       notes: [
         t("pricing.notes.credits", shared),
         pricing.notes.renewal,

@@ -1,4 +1,9 @@
-import { getAuthPath, supportEmail } from "@/lib/routes";
+import {
+  getAuthPath,
+  getWhatsAppUrl,
+  supportEmail,
+  whatsappDisplay,
+} from "@/lib/routes";
 import type { Locale } from "@/i18n/config";
 import type { LandingCopy } from "@/types/landing";
 import { ChannelStrip } from "./ChannelStrip";
@@ -9,6 +14,7 @@ import { LandingPricing } from "./LandingPricing";
 import { LandingTeam } from "./LandingTeam";
 import { LandingTeamDemo } from "./LandingTeamDemo";
 import { TeamCharacter } from "./TeamCharacter";
+import { WhatsAppButton } from "./WhatsAppButton";
 
 interface LandingPageProps {
   copy: LandingCopy;
@@ -134,9 +140,10 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
               <a className="button button-primary" href={signupPath}>
                 {copy.signup.primary}
               </a>
-              <a className="button button-secondary" href="#pricing">
-                {copy.signup.secondary}
-              </a>
+              <WhatsAppButton
+                label={copy.signup.whatsapp}
+                message={copy.signup.whatsappMessage}
+              />
             </div>
           </div>
           <div aria-hidden="true" className="shell closing-team">
@@ -170,6 +177,18 @@ export function LandingPage({ copy, locale }: LandingPageProps) {
             {copy.footer.contactLabel}:{" "}
             <a className="text-link" dir="ltr" href={`mailto:${supportEmail}`}>
               {supportEmail}
+            </a>
+          </p>
+          <p className="footer-text">
+            {copy.footer.whatsappLabel}:{" "}
+            <a
+              className="text-link"
+              dir="ltr"
+              href={getWhatsAppUrl(copy.signup.whatsappMessage)}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              {whatsappDisplay}
             </a>
           </p>
           <p className="footer-text">{copy.footer.trademarks}</p>

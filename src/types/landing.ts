@@ -167,6 +167,11 @@ export interface LandingCopy {
     plans: LandingPricingPlan[];
     trial: LandingTrial;
     accordions: LandingQuestion[];
+    help: {
+      text: string;
+      cta: string;
+      message: string;
+    };
   };
   faq: {
     title: string;
@@ -175,11 +180,13 @@ export interface LandingCopy {
   signup: {
     title: string;
     primary: string;
-    secondary: string;
+    whatsapp: string;
+    whatsappMessage: string;
   };
   footer: {
     tagline: string;
     contactLabel: string;
+    whatsappLabel: string;
     pricing: string;
     team: string;
     privacy: string;

@@ -2,6 +2,14 @@ import type { Locale } from "@/i18n/config";
 
 export const supportEmail = "support@wkil.app";
 
+/** The sales number people write to on WhatsApp; the same one as on getwkil.com. */
+export const whatsappDisplay = "01515277663";
+
+/** Opens a WhatsApp chat with us, with the first message already written. */
+export function getWhatsAppUrl(message: string) {
+  return `https://wa.me/201515277663?text=${encodeURIComponent(message)}`;
+}
+
 export const metaPricingUrl =
   "https://business.whatsapp.com/products/platform-pricing";
 
