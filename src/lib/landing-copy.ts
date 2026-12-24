@@ -132,8 +132,11 @@ export function composeLandingCopy(
     pricing: {
       title: pricing.title,
       intro: pricing.intro,
+      metaTitle: pricing.metaTitle,
       metaFees: pricing.metaFees,
       metaLink: pricing.metaLink,
+      notesTitle: pricing.notesTitle,
+      help: pricing.help,
       notes: [
         t("pricing.notes.credits", shared),
         pricing.notes.renewal,
@@ -146,6 +149,7 @@ export function composeLandingCopy(
       plans: planCards,
       trial: {
         label: pricing.trial.label,
+        title: t("pricing.trial.title", shared),
         text: t("pricing.trial.text", shared),
       },
       accordions: [

@@ -19,8 +19,9 @@ export interface LandingSeoCopy {
   imageAlt: string;
 }
 
-export interface LandingLabelledText {
+export interface LandingTrial {
   label: string;
+  title: string;
   text: string;
 }
 
@@ -46,6 +47,22 @@ export interface LandingTeamMember {
   name: string;
   role: string;
   spares: string;
+}
+
+/** Small examples of each member's work, shown on the team tiles. */
+export interface LandingTeamSamples {
+  ask: string;
+  answer: string;
+  order: string;
+  confirm: string;
+  cancel: string;
+  post: string;
+  postTime: string;
+  sources: string[];
+  total: string;
+  totalLabel: string;
+  answered: string;
+  answeredLabel: string;
 }
 
 export interface LandingTeamDemoStep {
@@ -90,14 +107,16 @@ export interface LandingCopy {
     secondaryCta: string;
     note: string;
   };
-  diagram: {
+  heroChat: {
     ariaLabel: string;
-    you: string;
-    youHint: string;
-    managerHint: string;
-    teamLabel: string;
-    customers: string;
-    customersHint: string;
+    store: string;
+    time: string;
+    question: string;
+    reply: string;
+    order: string;
+    confirm: string;
+    cancel: string;
+    thanks: string;
   };
   channels: {
     label: string;
@@ -121,6 +140,7 @@ export interface LandingCopy {
     intro: string;
     sparesLabel: string;
     members: LandingTeamMember[];
+    samples: LandingTeamSamples;
   };
   audience: {
     title: string;
@@ -133,8 +153,10 @@ export interface LandingCopy {
   pricing: {
     title: string;
     intro: string;
+    metaTitle: string;
     metaFees: string;
     metaLink: string;
+    notesTitle: string;
     notes: string[];
     unit: string;
     recommendedBadge: string;
@@ -143,8 +165,13 @@ export interface LandingCopy {
       items: string[];
     };
     plans: LandingPricingPlan[];
-    trial: LandingLabelledText;
+    trial: LandingTrial;
     accordions: LandingQuestion[];
+    help: {
+      text: string;
+      cta: string;
+      message: string;
+    };
   };
   faq: {
     title: string;
@@ -153,11 +180,13 @@ export interface LandingCopy {
   signup: {
     title: string;
     primary: string;
-    secondary: string;
+    whatsapp: string;
+    whatsappMessage: string;
   };
   footer: {
     tagline: string;
     contactLabel: string;
+    whatsappLabel: string;
     pricing: string;
     team: string;
     privacy: string;
@@ -195,7 +224,7 @@ export interface LandingMessages extends Omit<LandingCopy, "audience" | "pricing
     unlimitedConfirmations: string;
     notes: Record<"credits" | "renewal" | "assistant" | "protection", string>;
     plans: Record<"free" | "starter" | "growth" | "scale", LandingPlanMessages>;
-    trial: LandingLabelledText;
+    trial: LandingTrial;
     accordions: Record<"pack" | "limit" | "custom", LandingQuestion>;
   };
   demoChat: {

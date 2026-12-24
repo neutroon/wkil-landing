@@ -77,8 +77,8 @@ export function localDemoReply(
 
   if (instagramMention.test(text)) {
     return isArabic
-      ? "لأ. وكيل مش بيرد ولا بينشر على إنستجرام. والنشر على فيسبوك بس."
-      : "No. Wkil doesn't reply or publish on Instagram. Publishing is Facebook only.";
+      ? "أيوه. وكيل بيرد على رسايل إنستجرام وكومنتاته، وبوستات خطة المحتوى اللي فيها صورة واحدة بتتنشر على حسابك بعد موافقتك."
+      : "Yes. Wkil answers Instagram messages and comments, and content plan posts with one image are published to your account once you approve.";
   }
 
   if (hasAny(["doesn't", "does not", "can't do", "مش بيعمل", "ميعملش", "مبيعملش"])) {
@@ -87,8 +87,8 @@ export function localDemoReply(
     }
 
     return isArabic
-      ? "مش بيرد ولا بينشر على إنستجرام، والنشر على فيسبوك بس. مش مربوط بأي CRM جاهز، ومفيش ربط جاهز مع متاجر غير wkil.store أو ويب هوك. تأكيد الأوردرات شغال على الأوردرات اللي بتيجي من متجر مربوط. ومش بيفهم الفويس والصور في الكومنتات وشات الموقع."
-      : "It doesn't reply or publish on Instagram, and publishing is Facebook only. It has no ready-made CRM integration, and no ready-made store connections other than wkil.store or a webhook. Order confirmation works on orders from a connected store. It doesn't understand voice notes and images in comments or the site chat.";
+      ? "مش مربوط بأي CRM جاهز، ومفيش ربط جاهز مع متاجر غير wkil.store أو ويب هوك. تأكيد الأوردرات شغال على الأوردرات اللي بتيجي من متجر مربوط. ومش بيفهم الفويس والصور في الكومنتات وشات الموقع."
+      : "It has no ready-made CRM integration, and no ready-made store connections other than wkil.store or a webhook. Order confirmation works on orders from a connected store. It doesn't understand voice notes and images in comments or the site chat.";
   }
 
   if (hasAny(["مش عارف", "ميعرفش", "doesn’t know", "don't know", "unknown"])) {
@@ -97,8 +97,8 @@ export function localDemoReply(
 
   if (hasAny(["content", "post", "publish", "schedule", "caption", "ideas", "strategy", "محتوى", "منشور", "نشر", "ينشر", "بوست", "كابشن", "أفكار", "جدول"])) {
     return isArabic
-      ? "أيوه، بس على فيسبوك. قوله الهدف والتواريخ وعدد البوستات، يعملك خطة وتتحفظ مسودة، ويكتب نص كل بوست. وبعد موافقتك بينشر أو يجدول على صفحتك."
-      : "Yes, on Facebook only. Give it the goal, dates and number of posts, and it makes a plan saved as a draft and writes each post. After you approve, it publishes or schedules to your page.";
+      ? "أيوه، على فيسبوك وإنستجرام. قوله الهدف والتواريخ وعدد البوستات، يعملك خطة وتتحفظ مسودة، ويكتب نص كل بوست. وبعد موافقتك البوست بيتنشر في ميعاده. وإنستجرام محتاج صورة واحدة في البوست."
+      : "Yes, on Facebook and Instagram. Give it the goal, dates and number of posts, and it makes a plan saved as a draft and writes each post. After you approve, each post goes out on time. Instagram posts need one image.";
   }
 
   if (pricingReply && hasAny(priceWords)) {
@@ -113,8 +113,8 @@ export function localDemoReply(
 
   if (hasAny(["whatsapp", "messenger", "facebook", "channel", "reply", "replies", "واتساب", "ماسنجر", "فيسبوك", "قنوات", "قناة", "بيرد", "يرد", "كومنت"])) {
     return isArabic
-      ? "بيرد في 4 أماكن: واتساب، ماسنجر، شات الموقع، وكومنتات فيسبوك. وبينشر في مكان واحد: صفحة فيسبوك."
-      : "It answers in 4 places: WhatsApp, Messenger, your site chat and Facebook comments. It publishes in 1: your Facebook page.";
+      ? "بيرد على واتساب، ماسنجر، إنستجرام، شات الموقع، وكومنتات فيسبوك. وبينشر على فيسبوك وإنستجرام."
+      : "It answers on WhatsApp, Messenger, Instagram, your site chat and Facebook comments. It publishes to Facebook and Instagram.";
   }
 
   if (hasAny(["system", "crm", "integration", "api", "نظام", "ربط"])) {
@@ -136,6 +136,6 @@ export function localDemoReply(
   }
 
   return isArabic
-    ? "قول لوكيل عايز إيه، وهو يشيل عنك الرسايل والكومنتات وتأكيد الأوردرات وبوستات فيسبوك. اسألني عن أي حاجة فيهم، أو عن اللي مش بيعمله."
-    : "Tell Wkil what you need, and it takes messages, comments, order confirmation and Facebook posts off your hands. Ask me about any of them, or about what it doesn't do.";
+    ? "قول لوكيل عايز إيه، وهو يشيل عنك الرسايل والكومنتات وتأكيد الأوردرات والبوستات. اسألني عن أي حاجة فيهم، أو عن اللي مش بيعمله."
+    : "Tell Wkil what you need, and it takes messages, comments, order confirmation and posts off your hands. Ask me about any of them, or about what it doesn't do.";
 }

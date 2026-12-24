@@ -75,13 +75,13 @@ test("localDemoReply answers every suggested starter with the right topic", () =
   assert.ok(localDemoReply("What doesn't Wkil do?", "en").includes("CRM"));
 });
 
-test("localDemoReply says no to Instagram however it is asked", () => {
+test("localDemoReply says yes to Instagram however it is asked", () => {
   for (const question of ["بترد على إنستجرام؟", "بينشر على انستجرام؟", "شغال على انستا؟"]) {
-    assert.ok(localDemoReply(question, "ar").startsWith("لأ."));
+    assert.ok(localDemoReply(question, "ar").startsWith("أيوه. وكيل بيرد على رسايل إنستجرام"));
   }
 
   for (const question of ["Do you reply on Instagram?", "Does it publish to instagram?", "post on insta?"]) {
-    assert.ok(localDemoReply(question, "en").startsWith("No."));
+    assert.ok(localDemoReply(question, "en").startsWith("Yes. Wkil answers Instagram"));
   }
 });
 
@@ -97,11 +97,11 @@ test("localDemoReply recognises Instagram with Arabic prefixes, suffixes and spe
   ];
 
   for (const question of questions) {
-    assert.ok(localDemoReply(question, "ar").startsWith("لأ."), question);
+    assert.ok(localDemoReply(question, "ar").startsWith("أيوه. وكيل بيرد على رسايل إنستجرام"), question);
   }
 
-  assert.ok(localDemoReply("Is Instagram's inbox supported?", "en").startsWith("No."));
-  assert.ok(localDemoReply("INSTA?", "en").startsWith("No."));
+  assert.ok(localDemoReply("Is Instagram's inbox supported?", "en").startsWith("Yes. Wkil answers Instagram"));
+  assert.ok(localDemoReply("INSTA?", "en").startsWith("Yes. Wkil answers Instagram"));
 });
 
 test("localDemoReply does not mistake other words for Instagram", () => {
@@ -112,11 +112,11 @@ test("localDemoReply does not mistake other words for Instagram", () => {
     "For instance, can it book?",
     "Do you take InstaPay?",
   ]) {
-    assert.equal(localDemoReply(question, "en").startsWith("No."), false, question);
+    assert.equal(localDemoReply(question, "en").startsWith("Yes. Wkil answers Instagram"), false, question);
   }
 
   for (const question of ["بتقبلوا إنستاباي؟", "بتقبلوا انستاباي؟", "محتاج انستالر؟"]) {
-    assert.equal(localDemoReply(question, "ar").startsWith("لأ."), false, question);
+    assert.equal(localDemoReply(question, "ar").startsWith("أيوه. وكيل بيرد على رسايل إنستجرام"), false, question);
   }
 });
 
