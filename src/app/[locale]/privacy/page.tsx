@@ -52,7 +52,7 @@ const privacyCopy = {
         body: [
           "Wkil uses the business knowledge you provide to draft replies and flag when a conversation needs human review.",
           "Customer memory keeps useful context, such as interests, follow-up needs, and channel details, for your team and for the AI that answers your customers.",
-          "After the AI replies, it updates a short note about that customer, such as what they want, their preferences, and what was agreed, and uses it in later replies to them. Your team can see, edit, or clear the note. The AI is told to leave out health, payment, and contact details, and the note is used only for your business.",
+          "After the AI replies, it updates a short note about that customer, such as what they want, their preferences, and what was agreed, and uses it in later replies to them. Your team can see, edit, or clear the note. It can include details the customer shares in the chat, such as contact, payment, or health details, when they help serve that customer. The note is used only for your business.",
           "To write and use the note, its text is sent with the conversation to the AI provider that writes the replies.",
         ],
       },
@@ -116,7 +116,7 @@ const privacyCopy = {
         body: [
           "يستخدم الوكيل معرفة النشاط التي تضيفها لصياغة الردود وتحديد المحادثات التي تحتاج مراجعة من موظف.",
           "تحتفظ ذاكرة العميل بسياق مفيد مثل الاهتمامات واحتياج المتابعة وتفاصيل القناة لفريقك وللذكاء الاصطناعي الذي يرد على عملائك.",
-          "بعد أن يرد الذكاء الاصطناعي، يحدّث ملاحظة قصيرة عن هذا العميل، مثل ما يريده وتفضيلاته وما تم الاتفاق عليه، ويستخدمها في ردوده التالية عليه. ويستطيع فريقك رؤية الملاحظة أو تعديلها أو مسحها. والتعليمات المعطاة للذكاء الاصطناعي هي ألا يكتب فيها تفاصيل صحية أو تفاصيل الدفع أو بيانات التواصل، ولا تُستخدم الملاحظة إلا في نشاطك التجاري.",
+          "بعد أن يرد الذكاء الاصطناعي، يحدّث ملاحظة قصيرة عن هذا العميل، مثل ما يريده وتفضيلاته وما تم الاتفاق عليه، ويستخدمها في ردوده التالية عليه. ويستطيع فريقك رؤية الملاحظة أو تعديلها أو مسحها. وقد تتضمن تفاصيل يذكرها العميل في المحادثة، مثل بيانات التواصل أو الدفع أو الصحة، عندما تساعد في خدمته. ولا تُستخدم الملاحظة إلا في نشاطك التجاري.",
           "لكتابة الملاحظة واستخدامها، يُرسَل نصها مع المحادثة إلى مزوّد الذكاء الاصطناعي الذي يكتب الردود.",
         ],
       },
