@@ -174,6 +174,15 @@ test("Meta fees are stated in the open on the pricing section", () => {
   assert.match(en.pricing.metaFees, /to Meta directly/);
 });
 
+test("prices are said to include VAT on the pricing section and in the demo chat", () => {
+  for (const text of [ar.pricing.intro, ar.demoChat.pricingReply]) {
+    assert.match(text, /الأسعار شاملة الضريبة/);
+  }
+  for (const text of [en.pricing.intro, en.demoChat.pricingReply]) {
+    assert.match(text, /prices include VAT/i);
+  }
+});
+
 test("paid plans have their own button label and only Free reuses the main one", () => {
   for (const copy of [ar, en]) {
     const { free, ...paid } = copy.pricing.plans;

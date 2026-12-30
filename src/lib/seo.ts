@@ -86,6 +86,14 @@ export function buildLandingJsonLd({
           name: offer.name,
           price: String(offer.price),
           priceCurrency: currency,
+          priceSpecification: {
+            "@type": "UnitPriceSpecification",
+            price: String(offer.price),
+            priceCurrency: currency,
+            valueAddedTaxIncluded: true,
+            // Per month, the unit the cards show.
+            referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
+          },
         })),
       },
     ],

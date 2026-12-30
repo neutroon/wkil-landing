@@ -14,8 +14,10 @@ export const metaPricingUrl =
   "https://business.whatsapp.com/products/platform-pricing";
 
 /**
- * Where a paid plan's button goes. Today that is sign-up carrying the chosen plan;
- * once Paymob checkout is live in the app, only this function has to change.
+ * Where a paid plan's button goes: the app's sign-up page with the chosen plan. The app keeps
+ * the plan in the browser and opens Change plan on it once the merchant is in; a merchant who
+ * is already signed in is taken there straight away. Paying for the plan starts from that
+ * screen, so this link needs no change when online payment opens in the app.
  */
 export function getPlanCheckoutPath(locale: Locale, planId: string) {
   return `${getAuthPath(locale, "signup")}?plan=${encodeURIComponent(planId)}`;

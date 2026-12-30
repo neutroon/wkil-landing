@@ -241,7 +241,7 @@
   },
   "pricing": {
     "title": "Pricing",
-    "intro": "All plans are in Egyptian pounds. Every plan has two allowances: a full team for your own work, and Wkil answering your customers' messages.",
+    "intro": "All plans are in Egyptian pounds, and prices include VAT. Every plan has two allowances: a full team for your own work, and Wkil answering your customers' messages.",
     "metaFees": "WhatsApp fees aren't part of the plan price. You pay them to Meta directly, with no markup from Wkil: on order confirmation messages, and on WhatsApp replies after the first 1,000 messages a month per number. The thank-you message after a customer taps Confirm or Cancel counts as a reply. Messenger, Instagram and site chat carry no Meta fees.",
     "metaLink": "See Meta's current prices",
     "notes": {
@@ -367,7 +367,7 @@
     "whatsappMessage": "Hi, I'd like to know more about Wkil."
   },
   "demoChat": {
-    "pricingReply": "There are 4 plans: Free, Starter at EGP {starterPrice} a month, Growth at EGP {growthPrice} and Scale at EGP {scalePrice}. Paid plans include unlimited order confirmations. Meta's WhatsApp fees are separate."
+    "pricingReply": "There are 4 plans: Free, Starter at EGP {starterPrice} a month, Growth at EGP {growthPrice} and Scale at EGP {scalePrice}. Prices include VAT. Paid plans include unlimited order confirmations. Meta's WhatsApp fees are separate."
   },
   "footer": {
     "tagline": "Wkil. A team of AI agents for businesses in Egypt.",
